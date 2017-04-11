@@ -6,6 +6,7 @@ Push to talk:
 * [React Motion](https://github.com/chenglou/react-motion) - a spring that solves your animation problems
 * [Linear Gradient](https://github.com/react-native-community/react-native-linear-gradient) - a <LinearGradient /> component for react-native 
 * [SVG](https://github.com/react-native-community/react-native-svg) - SVG library for React Native
+* [Audio](https://github.com/jsierles/react-native-audio) - Audio recorder library for React Native
 
 Icons:
 * [Vector Icons](https://github.com/oblador/react-native-vector-icons) - Customizable Icons for React Native with support for NavBar/TabBar/ToolbarAndroid, image source and full styling
