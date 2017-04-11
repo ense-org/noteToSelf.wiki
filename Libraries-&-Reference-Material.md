@@ -1,0 +1,11 @@
+# React Native Libraries:
+
+Push to talk:
+* [Lottie](https://github.com/airbnb/lottie-react-native) - lottie wrapper for React Native
+* [DeviceInfo](https://github.com/rebeccahughes/react-native-device-info) - device Information for React Native iOS and Android
+* [React Motion](https://github.com/chenglou/react-motion) - a spring that solves your animation problems
+* [Linear Gradient](https://github.com/react-native-community/react-native-linear-gradient) - a <LinearGradient /> component for react-native 
+* [SVG](https://github.com/react-native-community/react-native-svg) - SVG library for React Native
+
+Icons:
+* [Vector Icons](https://github.com/oblador/react-native-vector-icons) - Customizable Icons for React Native with support for NavBar/TabBar/ToolbarAndroid, image source and full styling
