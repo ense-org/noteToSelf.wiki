@@ -10,3 +10,6 @@ Push to talk animation:
 
 Audio recording and upload:
 * [Audio](https://github.com/jsierles/react-native-audio) - Audio recorder library for React Native
+* [Sound](https://github.com/zmxv/react-native-sound) - React Native module for playing sound clips
+* [AWS SDK](https://github.com/awslabs/aws-sdk-react-native) - AWS SDK for React Native (developer preview)
+
