@@ -1,3 +1,6 @@
+# Design/UI:
+* [NativeBase](https://github.com/GeekyAnts/NativeBase) - Essential cross-platform UI components for React Native [https://nativebase.io/](https://nativebase.io/) 
+
 # React Native Libraries:
 
 Push to talk animation:
@@ -11,7 +14,7 @@ Push to talk animation:
 Audio recording and upload:
 * [Audio](https://github.com/jsierles/react-native-audio) - Audio recorder library for React Native
 * [Sound](https://github.com/zmxv/react-native-sound) - React Native module for playing sound clips
-* [AWS SDK](https://github.com/awslabs/aws-sdk-react-native) - AWS SDK for React Native (developer preview) -- MAYBE USE
+~~* [AWS SDK](https://github.com/awslabs/aws-sdk-react-native) - AWS SDK for React Native (developer preview) -- MAYBE USE~~
 * [Offline Utils](https://github.com/rauliyohmc/react-native-offline-utils) - Handy toolbelt to deal nicely with offline/online connectivity in a React Native app -- MAYBE USE
 
 
